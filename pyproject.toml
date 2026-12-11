@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "suman-portfolio-cli"
+version = "1.0.0"
+description = "Suman's developer portfolio in your terminal"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+suman = "suman_cli:main"
+
+[tool.setuptools]
+py-modules = ["suman_cli"]
